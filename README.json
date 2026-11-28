@@ -433,7 +433,7 @@
                 "open_issues": 22,
                 "owner": "MaikKlein",
                 "repo": "unreal-rust",
-                "stars": 2251,
+                "stars": 2252,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:36:54.166Z"
@@ -729,7 +729,7 @@
                 "open_issues": 4,
                 "owner": "BenPyton",
                 "repo": "ProceduralDungeon",
-                "stars": 845,
+                "stars": 844,
                 "topics": [
                   "cpp",
                   "dungeon-generator",
@@ -800,7 +800,7 @@
             "open_issues": 2,
             "owner": "tomlooman",
             "repo": "ActionRoguelike",
-            "stars": 4675,
+            "stars": 4674,
             "topics": [
               "c-plus-plus",
               "cpp",
@@ -985,7 +985,7 @@
                 "open_issues": 46,
                 "owner": "Allar",
                 "repo": "ue5-style-guide",
-                "stars": 6345,
+                "stars": 6344,
                 "topics": [
                   "blueprint",
                   "lint",
@@ -1023,7 +1023,7 @@
                 "open_issues": 44,
                 "owner": "tranek",
                 "repo": "GASDocumentation",
-                "stars": 6003,
+                "stars": 6002,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:36:54.166Z"
@@ -1038,7 +1038,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:50:07.959Z",
+    "last_updated": "2026-11-28T21:49:58.530Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Unreal Engine 5",
