@@ -574,7 +574,7 @@
                 "open_issues": 110,
                 "owner": "sideeffects",
                 "repo": "HoudiniEngineForUnreal",
-                "stars": 1620,
+                "stars": 1621,
                 "topics": [
                   "houdini",
                   "houdini-digital-assets",
@@ -703,7 +703,7 @@
                 "open_issues": 274,
                 "owner": "VoxelPlugin",
                 "repo": "VoxelPluginFreeLegacy",
-                "stars": 1774,
+                "stars": 1775,
                 "topics": [
                   "terrain",
                   "transvoxel",
@@ -729,7 +729,7 @@
                 "open_issues": 4,
                 "owner": "BenPyton",
                 "repo": "ProceduralDungeon",
-                "stars": 844,
+                "stars": 845,
                 "topics": [
                   "cpp",
                   "dungeon-generator",
@@ -800,7 +800,7 @@
             "open_issues": 2,
             "owner": "tomlooman",
             "repo": "ActionRoguelike",
-            "stars": 4674,
+            "stars": 4676,
             "topics": [
               "c-plus-plus",
               "cpp",
@@ -985,7 +985,7 @@
                 "open_issues": 46,
                 "owner": "Allar",
                 "repo": "ue5-style-guide",
-                "stars": 6344,
+                "stars": 6343,
                 "topics": [
                   "blueprint",
                   "lint",
@@ -1038,7 +1038,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:49:58.530Z",
+    "last_updated": "2026-11-29T21:52:57.530Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Unreal Engine 5",
